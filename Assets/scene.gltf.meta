@@ -1,0 +1,215 @@
+fileFormatVersion: 2
+guid: b861e31cd3a088a42b8cf1b8b875e104
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\scene.bin
+    assetPath: Assets\scene.bin
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_0_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_0_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_0_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_0_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_0_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_0_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_1_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_1_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_1_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_1_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_1_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_2_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_2_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_2_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_2_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_2_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_2_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_baseColor.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_metallicRoughness.png
+    assetPath: Assets\textures\streetLightslightColors.048_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_emissive.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_emissive.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_normal.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_3_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_3_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_3_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_3_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_3_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_3_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_4_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_4_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_4_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_4_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_4_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_4_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_5_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_5_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_5_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_5_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_5_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_5_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_6_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_6_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_6_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_6_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_7_baseColor.png
+    assetPath: Assets\textures\Wall_3.056_7_baseColor.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_7_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_7_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_0_baseColor.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_0_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_0_metallicRoughness.png
+    assetPath: Assets\textures\streetLightslightColors.048_0_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_0_emissive.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_0_emissive.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_0_normal.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_0_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_8_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_8_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_8_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_8_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_9_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_9_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_9_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_9_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_10_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_10_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_11_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_11_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_12_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_12_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_13_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_13_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_1_baseColor.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_1_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\streetLightslightColors.048_1_emissive.jpeg
+    assetPath: Assets\textures\streetLightslightColors.048_1_emissive.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_14_baseColor.png
+    assetPath: Assets\textures\Wall_3.056_14_baseColor.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_14_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_14_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_14_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_14_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_15_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_15_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_15_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_15_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_15_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_15_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_16_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_16_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_16_metallicRoughness.png
+    assetPath: Assets\textures\Wall_3.056_16_metallicRoughness.png
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_16_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_16_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_17_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_17_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_17_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_17_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_18_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_18_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_18_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_18_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_19_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_19_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_19_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_19_normal.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_20_baseColor.jpeg
+    assetPath: Assets\textures\Wall_3.056_20_baseColor.jpeg
+  - type: 1
+    originalUri: Assets\textures\Wall_3.056_20_normal.jpeg
+    assetPath: Assets\textures\Wall_3.056_20_normal.jpeg
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_specular

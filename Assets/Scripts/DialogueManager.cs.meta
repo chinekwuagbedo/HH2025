@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cf0e2411d9da2474588dd185e0bd6535
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - textComponent: {instanceID: 0}
+  - choiceButtonPrefab: {fileID: 8274399976596887042, guid: dd60a9c5836739e44895fc790e3f8e55, type: 3}
+  - choiceContainer: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
